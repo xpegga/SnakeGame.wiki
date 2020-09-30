@@ -1,0 +1,1 @@
+This is the classic game named “SNAKE”. The main objective of Snake game is to feed an increasing length of a snake with food particles which are found at random positions. But this SnakeGame don't have food and it also can't increase length
